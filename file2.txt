@@ -1,0 +1,3 @@
+The field of artificial intelligence is a part of computer science.
+It focuses on creating systems that can carry out tasks needing human-like intelligence.
+Tasks such as visual perception, decision making, language translation, and speech recognition are key areas.
